@@ -7,7 +7,7 @@
 | **Curso** | Tecnologia em Desenvolvimento de Software Multiplataforma (DSM) – FATEC Jacareí |
 | **Turma de ingresso** | 1º Semestre de 2024 (1DSM – 2024) |
 | **Portfólio** | https://fatec-jacarei-dsm-portfolio.github.io/ra2581392413032/ |
-| **Vídeo de apresentação (pitch)** | _link do vídeo_ |
+| **Vídeo de apresentação (pitch)** | https://youtu.be/cIV_WAbVlIE |
 | **GitHub** | https://github.com/turnupthetaste |
 
 ## Projetos (ABPs)
